@@ -1,0 +1,10 @@
+[
+    {
+        "id": 33,
+        "nombre": "miguel",
+        "correo": "miguel@gmail.com",
+        "edad": 56,
+        "rol": "ADMIN",
+        "estado": "ACTIVO"
+    }
+]
